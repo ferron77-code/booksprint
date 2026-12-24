@@ -250,7 +250,7 @@ CLOSE = u"""
     <div class="contact rv">
       <div class="ci"><b>Talk to us</b><p><a href="tel:+13059698754">(305) 969-8754</a><br><a href="mailto:info@elighting.org">info@elighting.org</a></p></div>
       <div class="ci"><b>Where we work</b><p>12130 SW 114th Place<br>Miami, Florida &middot; serving the state<br>Mon&ndash;Fri, 8am&ndash;5pm</p></div>
-      <div class="ci"><b>Send the details</b><p><a href="contact.html">Project enquiry form &rarr;</a><br>Drawings, photos or a description &mdash; whatever you have.</p></div>
+      <div class="ci"><b>Send the details</b><p><a href="contact.html">Project inquiry form &rarr;</a><br>Drawings, photos or a description &mdash; whatever you have.</p></div>
     </div>
   </div>
 </section>

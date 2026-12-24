@@ -45,7 +45,7 @@ body += u"""
 <section class="sec sec-tight">
   <div class="wrap">
     <div class="head rv">
-      <p class="eyebrow">Project enquiry</p>
+      <p class="eyebrow">Project inquiry</p>
       <h2 class="disp">Tell us what<br>you're building</h2>
       <p class="lede">The more you can say about the space, the more useful the first call is. Nothing here is required except a way to reach you.</p>
     </div>
@@ -127,8 +127,8 @@ body += u"""
           <a class="btn btn-p" id="mailover" href="mailto:info@elighting.org">Email it instead &rarr;</a>
         </div>
       </div>
-      <button class="btn btn-p" type="submit">Send enquiry</button>
-      <p class="formnote">Prefer to talk? Call <a href="tel:+13059698754" style="color:var(--brand)">(305) 969-8754</a>. We use what you send here to answer your enquiry, nothing else.</p>
+      <button class="btn btn-p" type="submit">Send inquiry</button>
+      <p class="formnote">Prefer to talk? Call <a href="tel:+13059698754" style="color:var(--brand)">(305) 969-8754</a>. We use what you send here to answer your inquiry, nothing else.</p>
     </form>
   </div>
 </section>
@@ -158,7 +158,7 @@ body = body.replace(
 
 page("contact.html",
      "Contact — Worldwide Distributors",
-     "Talk to Worldwide Distributors about lighting, electrical or construction in Florida. Call (305) 969-8754 or send a project enquiry.",
+     "Talk to Worldwide Distributors about lighting, electrical or construction in Florida. Call (305) 969-8754 or send a project inquiry.",
      body)
 
 
@@ -172,7 +172,7 @@ thanks = u"""
 <section class="sec" style="padding-top:clamp(90px,14vh,180px)">
   <div class="wrap">
     <div class="head rv">
-      <p class="eyebrow">Enquiry received</p>
+      <p class="eyebrow">Inquiry received</p>
       <h2 class="disp">Thank you.<br>It is in.</h2>
       <p class="lede">Someone will come back to you shortly &mdash; usually the same working day, and by the next one at the latest. If it is urgent, call rather than wait.</p>
       <div class="btns" style="margin-top:26px">
@@ -190,7 +190,7 @@ thanks = u"""
       <h2 class="disp">Anything else<br>worth sending</h2>
     </div>
     <dl class="rows rv">
-      <div class="row"><dt>More photos</dt><dd>If you had more than five, or something too large for the form, email them to <a href="mailto:info@elighting.org" style="color:var(--brand)">info@elighting.org</a> and we will put them with your enquiry.</dd></div>
+      <div class="row"><dt>More photos</dt><dd>If you had more than five, or something too large for the form, email them to <a href="mailto:info@elighting.org" style="color:var(--brand)">info@elighting.org</a> and we will put them with your inquiry.</dd></div>
       <div class="row"><dt>Drawings</dt><dd>A lease plan, a survey or an architect's set, if one exists and you did not attach it.</dd></div>
       <div class="row"><dt>Hours</dt><dd>Monday to Friday, 8am &ndash; 5pm. Messages left outside those hours are picked up the next morning.</dd></div>
     </dl>
@@ -200,6 +200,6 @@ thanks = u"""
 
 page("thanks.html",
      "Thank you — Worldwide Distributors",
-     "Your enquiry has been received. Someone from Worldwide Distributors will be in touch shortly.",
+     "Your inquiry has been received. Someone from Worldwide Distributors will be in touch shortly.",
      thanks,
      noindex=True)

@@ -419,7 +419,7 @@
       lines.push("", "[Attach your photos or drawings to this email before sending.]");
 
       link.href = "mailto:info@elighting.org"
-        + "?subject=" + encodeURIComponent("Project enquiry" + (v("name") ? " \u2014 " + v("name") : ""))
+        + "?subject=" + encodeURIComponent("Project inquiry" + (v("name") ? " \u2014 " + v("name") : ""))
         + "&body=" + encodeURIComponent(lines.join("\n"));
       panel.hidden = false;
       panel.scrollIntoView({ block: "center" });
